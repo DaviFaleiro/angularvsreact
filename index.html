@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular vs React - Guia Completo</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-code me-2"></i>Angular vs React
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#intro">Introdução</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#angular">Angular</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#react">React</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#comparison">Comparação</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resources">Recursos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title mb-4 animate-fade-in">
+                        Angular <span class="vs-text">vs</span> React
+                    </h1>
+                    <p class="hero-subtitle mb-5 animate-fade-in-delay">
+                        Descubra as diferenças, vantagens e quando usar cada framework JavaScript
+                    </p>
+                    <div class="hero-stats row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="stat-card">
+                                <i class="fab fa-angular stat-icon angular-color"></i>
+                                <h3>327K+</h3>
+                                <p>Sites usando Angular</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-card">
+                                <i class="fab fa-react stat-icon react-color"></i>
+                                <h3>11.9M+</h3>
+                                <p>Sites usando React</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-card">
+                                <i class="fas fa-users stat-icon"></i>
+                                <h3>Milhões</h3>
+                                <p>Desenvolvedores ativos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#intro" class="btn btn-primary btn-lg me-3 smooth-scroll">
+                        <i class="fas fa-rocket me-2"></i>Começar Exploração
+                    </a>
+                    <a href="#comparison" class="btn btn-outline-light btn-lg smooth-scroll">
+                        <i class="fas fa-balance-scale me-2"></i>Ver Comparação
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="intro" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Por que Angular e React?</h2>
+                    <p class="section-subtitle">
+                        Entenda a importância dos frameworks JavaScript modernos no desenvolvimento web
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Performance</h4>
+                        <p>Ambos oferecem otimizações avançadas para criar aplicações web rápidas e eficientes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h4>Componentização</h4>
+                        <p>Arquitetura baseada em componentes reutilizáveis que facilita a manutenção do código.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Comunidade</h4>
+                        <p>Comunidades ativas e vibrantes com vasta documentação e suporte contínuo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Angular Section -->
+    <section id="angular" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="framework-logo text-center mb-4">
+                        <i class="fab fa-angular angular-color"></i>
+                        <h2 class="mt-3">Angular</h2>
+                        <p class="text-muted">Framework completo do Google</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="framework-info">
+                        <h3>Características Principais</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Framework completo e opinionado</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>TypeScript nativo</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Data binding bidirecional</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>CLI robusta</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Injeção de dependência</li>
+                        </ul>
+                        
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <h5 class="text-success">Vantagens</h5>
+                                <ul class="pros-cons-list">
+                                    <li>Estrutura bem definida</li>
+                                    <li>Ideal para grandes aplicações</li>
+                                    <li>Ecossistema completo</li>
+                                    <li>Suporte do Google</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h5 class="text-warning">Desvantagens</h5>
+                                <ul class="pros-cons-list">
+                                    <li>Curva de aprendizado íngreme</li>
+                                    <li>Bundle maior</li>
+                                    <li>Menos flexibilidade</li>
+                                    <li>Complexidade inicial</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-angular mt-3" data-bs-toggle="modal" data-bs-target="#angularCodeModal">
+                            <i class="fas fa-code me-2"></i>Ver Exemplo de Código
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="mb-3">Empresas que Utilizam Angular</h4>
+                    <div class="companies-grid">
+                        <div class="company-card">Google</div>
+                        <div class="company-card">Microsoft</div>
+                        <div class="company-card">Forbes</div>
+                        <div class="company-card">Nike</div>
+                        <div class="company-card">Samsung</div>
+                        <div class="company-card">PayPal</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- React Section -->
+    <section id="react" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="framework-logo text-center mb-4">
+                        <i class="fab fa-react react-color"></i>
+                        <h2 class="mt-3">React</h2>
+                        <p class="text-muted">Biblioteca para UI do Facebook</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="framework-info">
+                        <h3>Características Principais</h3>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Biblioteca focada em UI</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Virtual DOM</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Componentes reutilizáveis</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>JSX</li>
+                            <li><i class="fas fa-check-circle text-success me-2"></i>Hooks</li>
+                        </ul>
+                        
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <h5 class="text-success">Vantagens</h5>
+                                <ul class="pros-cons-list">
+                                    <li>Curva de aprendizado suave</li>
+                                    <li>Grande flexibilidade</li>
+                                    <li>Performance excelente</li>
+                                    <li>Comunidade ativa</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h5 class="text-warning">Desvantagens</h5>
+                                <ul class="pros-cons-list">
+                                    <li>Não é framework completo</li>
+                                    <li>Muitas decisões de ferramentas</li>
+                                    <li>Documentação em mudança</li>
+                                    <li>Configuração inicial</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-react mt-3" data-bs-toggle="modal" data-bs-target="#reactCodeModal">
+                            <i class="fas fa-code me-2"></i>Ver Exemplo de Código
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h4 class="mb-3">Empresas que Utilizam React</h4>
+                    <div class="companies-grid">
+                        <div class="company-card">Facebook</div>
+                        <div class="company-card">Netflix</div>
+                        <div class="company-card">Airbnb</div>
+                        <div class="company-card">Uber</div>
+                        <div class="company-card">Instagram</div>
+                        <div class="company-card">WhatsApp</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title text-white">Comparação Detalhada</h2>
+                    <p class="section-subtitle text-light">
+                        Análise lado a lado das principais características
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="comparison-table-container">
+                        <table class="table table-dark table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Aspecto</th>
+                                    <th class="angular-header">Angular</th>
+                                    <th class="react-header">React</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Tipo</strong></td>
+                                    <td>Framework completo</td>
+                                    <td>Biblioteca para UI</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Linguagem</strong></td>
+                                    <td>TypeScript (nativo)</td>
+                                    <td>JavaScript (TypeScript opcional)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Curva de Aprendizado</strong></td>
+                                    <td>Íngreme</td>
+                                    <td>Suave</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Tamanho do Bundle</strong></td>
+                                    <td>Maior</td>
+                                    <td>Menor</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Performance</strong></td>
+                                    <td>87% bom FID</td>
+                                    <td>85% bom FID</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Popularidade</strong></td>
+                                    <td>327K+ sites</td>
+                                    <td>11.9M+ sites</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="recommendation-card angular-card">
+                        <h4><i class="fab fa-angular me-2"></i>Use Angular quando:</h4>
+                        <ul>
+                            <li>Desenvolver aplicações corporativas grandes</li>
+                            <li>Trabalhar com equipes grandes</li>
+                            <li>Precisar de estrutura bem definida</li>
+                            <li>Quiser um ecossistema completo</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="recommendation-card react-card">
+                        <h4><i class="fab fa-react me-2"></i>Use React quando:</h4>
+                        <ul>
+                            <li>Precisar de flexibilidade máxima</li>
+                            <li>Desenvolver aplicações menores/médias</li>
+                            <li>Quiser controle total sobre ferramentas</li>
+                            <li>Priorizar performance e simplicidade</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Recursos e Links Úteis</h2>
+                    <p class="section-subtitle">
+                        Documentação oficial, tutoriais e comunidades para aprofundar seus conhecimentos
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="resource-card angular-resource">
+                        <h4><i class="fab fa-angular me-2"></i>Angular</h4>
+                        <div class="resource-links">
+                            <a href="https://angular.dev" target="_blank" class="resource-link">
+                                <i class="fas fa-book me-2"></i>Documentação Oficial
+                            </a>
+                            <a href="https://angular.dev/tutorials" target="_blank" class="resource-link">
+                                <i class="fas fa-graduation-cap me-2"></i>Tutoriais
+                            </a>
+                            <a href="https://github.com/angular/angular" target="_blank" class="resource-link">
+                                <i class="fab fa-github me-2"></i>GitHub
+                            </a>
+                            <a href="https://blog.angular.dev" target="_blank" class="resource-link">
+                                <i class="fas fa-blog me-2"></i>Blog Oficial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="resource-card react-resource">
+                        <h4><i class="fab fa-react me-2"></i>React</h4>
+                        <div class="resource-links">
+                            <a href="https://react.dev" target="_blank" class="resource-link">
+                                <i class="fas fa-book me-2"></i>Documentação Oficial
+                            </a>
+                            <a href="https://react.dev/learn" target="_blank" class="resource-link">
+                                <i class="fas fa-graduation-cap me-2"></i>Tutoriais
+                            </a>
+                            <a href="https://github.com/facebook/react" target="_blank" class="resource-link">
+                                <i class="fab fa-github me-2"></i>GitHub
+                            </a>
+                            <a href="https://react.dev/blog" target="_blank" class="resource-link">
+                                <i class="fas fa-blog me-2"></i>Blog Oficial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 Angular vs React Guide. Feito com <i class="fas fa-heart text-danger"></i></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Angular Code Modal -->
+    <div class="modal fade" id="angularCodeModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fab fa-angular me-2"></i>Exemplo Angular</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <pre><code class="language-typescript">// app.component.ts
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  template: `
+    &lt;div class="container"&gt;
+      &lt;h1&gt;{{ title }}&lt;/h1&gt;
+      &lt;p&gt;Bem-vindo ao meu aplicativo Angular!&lt;/p&gt;
+      &lt;button (click)="incrementCounter()"&gt;
+        Cliques: {{ counter }}
+      &lt;/button&gt;
+    &lt;/div&gt;
+  `,
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  title = 'Meu Primeiro App Angular';
+  counter = 0;
+
+  incrementCounter() {
+    this.counter++;
+  }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- React Code Modal -->
+    <div class="modal fade" id="reactCodeModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="fab fa-react me-2"></i>Exemplo React</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <pre><code class="language-javascript">// App.js
+import React, { useState } from 'react';
+
+function App() {
+  const [counter, setCounter] = useState(0);
+
+  const incrementCounter = () => {
+    setCounter(counter + 1);
+  };
+
+  return (
+    &lt;div className="container"&gt;
+      &lt;h1&gt;Meu Primeiro App React&lt;/h1&gt;
+      &lt;p&gt;Bem-vindo ao meu aplicativo React!&lt;/p&gt;
+      &lt;button onClick={incrementCounter}&gt;
+        Cliques: {counter}
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default App;</code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
